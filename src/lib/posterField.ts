@@ -215,6 +215,7 @@ export function createPosterField(canvas: HTMLCanvasElement, atlas: Atlas) {
     let mobile = false
     let sized = false
     let landingRanks: number[] = []
+    let tileOrder: number[] = []
 
     const resize = () => {
       const rect = canvas.getBoundingClientRect()
@@ -232,6 +233,42 @@ export function createPosterField(canvas: HTMLCanvasElement, atlas: Atlas) {
       })).sort((a, b) => a.distance - b.distance)
       landingRanks = []
       order.forEach(({ index }, rank) => { landingRanks[index] = rank })
+      // Shuffle a repeating pool of project posters so duplicates never line up
+      // in visible rows or diagonals across the wall.
+      const pool = Array.from({ length: columns * rows }, (_, index) => index % atlas.count)
+      for (let i = pool.length - 1; i > 0; i--) {
+        const j = Math.floor(random(i + 101) * (i + 1))
+        const swap = pool[i]
+        pool[i] = pool[j]
+        pool[j] = swap
+      }
+      const clashes = (index: number) => {
+        const value = pool[index]
+        const row = Math.floor(index / columns)
+        const col = index % columns
+        for (let dy = -1; dy <= 1; dy++) {
+          for (let dx = -1; dx <= 1; dx++) {
+            if (!dx && !dy) continue
+            const r = row + dy
+            const c = col + dx
+            if (r < 0 || r >= rows || c < 0 || c >= columns) continue
+            if (pool[r * columns + c] === value) return true
+          }
+        }
+        return false
+      }
+      for (let i = 0; i < pool.length; i++) {
+        let guard = 0
+        while (clashes(i) && guard < pool.length) {
+          const span = pool.length - i - 1
+          const j = span > 0 ? i + 1 + Math.floor(random(i * 31 + guard + 7) * span) : i
+          const swap = pool[i]
+          pool[i] = pool[j]
+          pool[j] = swap
+          guard++
+        }
+      }
+      tileOrder = pool
       if (sized && canvas.width === width && canvas.height === height) return
       canvas.width = width
       canvas.height = height
@@ -318,7 +355,7 @@ export function createPosterField(canvas: HTMLCanvasElement, atlas: Atlas) {
         gl.uniform1f(cardUniforms.uBend, spread * (0.2 + seed * 0.15 + speed * 0.2) + Math.sin(arrival * Math.PI) * 0.25 * wallInfluence)
         gl.uniform1f(cardUniforms.uArrival, smooth(0, 0.2, arrival))
         gl.uniform1f(cardUniforms.uSeed, seed * 12)
-        gl.uniform1f(cardUniforms.uIndex, (i * 3 + Math.floor(i / columns)) % atlas.count)
+        gl.uniform1f(cardUniforms.uIndex, tileOrder[i] ?? i % atlas.count)
         gl.drawArrays(gl.TRIANGLES, 0, points.length / 2)
       }
       gl.bindFramebuffer(gl.FRAMEBUFFER, null)

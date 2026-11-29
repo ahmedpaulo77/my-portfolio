@@ -109,6 +109,60 @@ export const contact = {
 
 export const projects: Project[] = [
   {
+    slug: 'hr-portal',
+    title: 'HR Portal',
+    category: 'HR management SaaS',
+    year: '2026',
+    role: 'React.js · Firebase · RTL Arabic · Dashboard UI',
+    summary:
+      'A complete human-resources platform with a public landing page, an admin dashboard and an employee portal — requests, leaves, attendance, documents and multi-level approvals in one place.',
+    cover: '/images/sites/hr-portal-cover.webp',
+    coverAlt: 'HR Portal sign-in screen with the Arabic welcome headline and role shortcuts',
+    intro:
+      'HR Portal is a full human-resources system built for companies that run on requests: time off, attendance, expenses, documents and payroll-adjacent workflows. It ships with three surfaces — a marketing landing page, an admin control panel and a self-service employee portal — all in Arabic with RTL layout and a built-in dark/light theme.',
+    challenge:
+      'Replace paper forms and group-chat approvals with one system where employees submit, managers review, and admins see the full picture — without training the whole company.',
+    approach: [
+      {
+        heading: 'Role-based dashboards',
+        body: 'Three tailored views — Admin, Manager and Employee — each showing only the stats and actions that role needs: pending requests, team overview and personal submissions.',
+      },
+      {
+        heading: 'Requests & multi-level approval',
+        body: 'Leaves, expenses, attendance corrections and documents flow through a configurable approval chain, with status badges and one-tap accept/reject actions.',
+      },
+      {
+        heading: 'RTL-first with dark mode',
+        body: 'Every screen is Arabic-first with correct RTL alignment, plus a dark/light toggle so the dashboard is comfortable in any office.',
+      },
+    ],
+    outcome:
+      'A live HR platform that replaces spreadsheets and chats with tracked requests, clear approvals and real-time visibility for every role.',
+    images: [
+      {
+        src: '/images/sites/hr-portal-detail.webp',
+        alt: 'HR Portal admin dashboard in dark mode with statistics cards, quick actions and recent activity',
+        caption: 'Admin dashboard — live stats, quick actions and the latest requests.',
+      },
+      {
+        src: '/images/sites/hr-portal-detail2.webp',
+        alt: 'HR Portal manager dashboard with pending approvals and team overview',
+        caption: 'Manager view — pending approvals and a team-wide overview.',
+      },
+      {
+        src: '/images/sites/hr-portal-detail3.webp',
+        alt: 'HR Portal employee portal with personal requests, balances and quick actions',
+        caption: 'Employee portal — personal requests, balances and quick actions.',
+      },
+      {
+        src: '/images/sites/hr-portal-detail4.webp',
+        alt: 'HR Portal public landing page in Arabic with the hero headline and feature grid',
+        caption: 'Public landing page — Arabic RTL marketing site for the platform.',
+      },
+    ],
+    link: 'https://ahmedpaulo77.github.io/hr-web/',
+  },
+  {
     slug: 'elkwayra',
     title: 'Elkwayra',
     category: 'Football quiz platform',

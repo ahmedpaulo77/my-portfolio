@@ -9,7 +9,7 @@ export async function createPosterAtlas(): Promise<{
   rows: number
 }> {
   const columns = 4
-  const rows = 4
+  const rows = 5
   const tileWidth = 512
   const tileHeight = 768
   const gutter = 2
