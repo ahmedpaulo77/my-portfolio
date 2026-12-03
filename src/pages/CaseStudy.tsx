@@ -104,11 +104,11 @@ export default function CaseStudy({ slug }: { slug: string }) {
         </div>
 
         <nav className="case-nav" aria-label="Case navigation">
-          <a href="/#work" onClick={go('/#work')}>
+          <a href="#/#work" onClick={go('/#work')}>
             <span className="meta">← All work</span>
             <span className="c-title">Selected Work</span>
           </a>
-          <a className="next" href={`/work/${next.slug}`} onClick={go(`/work/${next.slug}`)}>
+          <a className="next" href={`#/work/${next.slug}`} onClick={go(`/work/${next.slug}`)}>
             <span className="meta">Next case →</span>
             <span className="c-title">{next.title}</span>
           </a>

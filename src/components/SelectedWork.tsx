@@ -27,7 +27,7 @@ export function SelectedWork() {
             <li className="work-row" key={p.slug}>
               <a
                 className="work-row-link"
-                href={`/work/${p.slug}`}
+                href={`#/work/${p.slug}`}
                 onClick={go(p.slug)}
                 onMouseEnter={() => setActive(i)}
                 onFocus={() => setActive(i)}
@@ -60,7 +60,7 @@ export function SelectedWork() {
         <aside className="work-preview">
           <a
             className="work-preview-link"
-            href={`/work/${current.slug}`}
+            href={`#/work/${current.slug}`}
             onClick={go(current.slug)}
             aria-label={`View ${current.title} case study`}
             data-cursor="view"

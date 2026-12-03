@@ -28,7 +28,7 @@ Personal portfolio website built with React 18, TypeScript, Vite, and GSAP.
 - **About** — scroll-reveal bio with portrait
 - **Skills** — accessible accordion with tag pills
 - **Contact** — email copy-to-clipboard with ARIA live feedback, social links
-- **15 Case Studies** — each at `/work/:slug`, with full project narrative and image gallery
+- **17 Case Studies** — each at `#/work/:slug`, with full project narrative and image gallery
 - Page transition wipe, custom cursor, scroll position restoration on back navigation, reduced-motion fallbacks throughout
 
 ---

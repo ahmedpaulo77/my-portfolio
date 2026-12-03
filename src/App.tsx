@@ -71,7 +71,7 @@ export default function App() {
               <main id="main" style={{ padding: 'calc(var(--nav-h) + 80px) var(--pad) 80px' }}>
                 <h1 style={{ fontSize: 'clamp(40px, 8vw, 96px)' }}>404</h1>
                 <p style={{ margin: '16px 0 32px' }}>
-                  Page not found. <a className="u-link" href="/">Back home</a>.
+                  Page not found. <a className="u-link" href="#/">Back home</a>.
                 </p>
               </main>
             }

@@ -62,13 +62,13 @@ export const about = {
   heading: 'About',
   paragraphs: [
     'I’m a front-end developer based in Egypt, focused on React.js and Firebase. I build complete systems — not just pages: SaaS platforms, booking systems, and websites for clinics, businesses and online stores.',
-    'Graduate of Future University in Egypt (FUE). I work as a freelancer on Khamsat, Mostaql and LinkedIn, and I’ve shipped 14+ projects that are live and clickable.',
+    'Graduate of Future University in Egypt (FUE). I work as a freelancer on Khamsat, Mostaql and LinkedIn, and I’ve shipped 17 projects that are live and clickable.',
     'Every build starts with the flow: what the visitor needs to do, then the interface. I care about fast load times, clean responsive layouts, RTL Arabic support and handing over code the next developer can read.',
   ],
   experience: [
     { period: 'Now', item: 'Freelance front-end developer — React.js & Firebase' },
     { period: 'Platforms', item: 'Khamsat · Mostaql · LinkedIn' },
-    { period: 'Shipped', item: '14+ live projects — SaaS, booking, clinic & store websites' },
+    { period: 'Shipped', item: '17 live projects — SaaS, booking, clinic & store websites' },
   ],
   portrait: '/images/about-dev.jpg',
   portraitAlt: 'MacBook Pro with code editor open showing JavaScript and GSAP animation code',
