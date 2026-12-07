@@ -62,13 +62,13 @@ export const about = {
   heading: 'About',
   paragraphs: [
     'I’m a front-end developer based in Egypt, focused on React.js and Firebase. I build complete systems — not just pages: SaaS platforms, booking systems, and websites for clinics, businesses and online stores.',
-    'Graduate of Future University in Egypt (FUE). I work as a freelancer on Khamsat, Mostaql and LinkedIn, and I’ve shipped 17 projects that are live and clickable.',
+    'Graduate of Future University in Egypt (FUE). I work as a freelancer on Khamsat, Mostaql and LinkedIn, and I’ve shipped 18 projects that are live and clickable.',
     'Every build starts with the flow: what the visitor needs to do, then the interface. I care about fast load times, clean responsive layouts, RTL Arabic support and handing over code the next developer can read.',
   ],
   experience: [
     { period: 'Now', item: 'Freelance front-end developer — React.js & Firebase' },
     { period: 'Platforms', item: 'Khamsat · Mostaql · LinkedIn' },
-    { period: 'Shipped', item: '17 live projects — SaaS, booking, clinic & store websites' },
+    { period: 'Shipped', item: '18 live projects — SaaS, booking, clinic & store websites' },
   ],
   portrait: '/images/about-dev.jpg',
   portraitAlt: 'MacBook Pro with code editor open showing JavaScript and GSAP animation code',
@@ -293,6 +293,56 @@ export const projects: Project[] = [
       },
     ],
     link: 'https://rwcon-sa.com/',
+  },
+  {
+    slug: 'dar-furniture',
+    title: 'Dar',
+    category: 'Furniture storefront & configurator',
+    year: '2026',
+    role: 'React 18 · TypeScript · Vite · RTL Arabic · Pricing engine',
+    summary:
+      'A furniture workshop site where the price is part of the product: pick a model, a size and a fabric and the total plus the instalment plan recalculate instantly — then the whole order leaves in a single WhatsApp message.',
+    cover: '/images/sites/dar-cover.jpg',
+    coverAlt:
+      'Dar furniture homepage in Arabic with a sand linen three-seat sofa and the headline “furniture made to your size, not the warehouse’s”',
+    intro:
+      'Dar is a self-initiated concept for a furniture workshop that sells made-to-measure pieces. Most furniture sites show a photo and a phone number; this one lets the visitor build the piece — model, width in centimetres, fabric and leg finish — and watch the price, the deposit and the monthly instalment move with every choice. Six pieces across sofas, armchairs and tables, Arabic-first with a full RTL layout, and no back end: the whole catalogue lives in one typed file and the build ships as static files.',
+    challenge:
+      'Furniture pricing is where customers drop off: the size changes the price, the fabric changes it again, and the answer is usually “call us”. The brief was to make that calculation visible, keep it honest, and turn the finished configuration into a message the workshop can quote from — without a dashboard, a database or a single API call.',
+    approach: [
+      {
+        heading: 'A price engine, not a price tag',
+        body: 'Every piece has a base cost, a price per linear metre and a fabric multiplier, so 180 cm in linen and 260 cm in velvet are two different products at two different prices. The quote breaks itself down line by line, then adds a deposit-and-instalments plan, so the buyer sees the maths instead of trusting a number.',
+      },
+      {
+        heading: 'Photo and technical drawing side by side',
+        body: 'The studio photograph carries the realism, and a switch flips to a parametric SVG of the same piece that actually resizes with the chosen width and recolours with the chosen fabric — dimensions in centimetres drawn on the frame. Realism for desire, a schematic for decisions.',
+      },
+      {
+        heading: 'Static by design, deployable in one push',
+        body: 'No server, no database, no CMS to maintain: the catalogue is typed data, the artwork is geometry, and the build is a folder of static files. It runs on GitHub Pages behind a hash router, so the whole site is one repository and one Actions workflow.',
+      },
+    ],
+    outcome:
+      'A six-page Arabic storefront — home, filterable collection, product configurator, materials, workshop story and contact — where any piece can be specified, priced and sent to WhatsApp in under a minute, with a build small enough to host for free.',
+    images: [
+      {
+        src: '/images/sites/dar-detail.jpg',
+        alt: 'Dar collection page with filterable cards for sofas, armchairs and tables',
+        caption: 'The collection — six pieces, filtered by family, each card opening on its own configurator.',
+      },
+      {
+        src: '/images/sites/dar-detail2.jpg',
+        alt: 'Dar product page for the three-seat sofa with size options, fabric swatches and leg finishes',
+        caption: 'Product page — size, fabric and legs, with the live quote following every choice.',
+      },
+      {
+        src: '/images/sites/dar-detail3.jpg',
+        alt: 'Dar materials page listing six upholstery fabrics and three table finishes',
+        caption: 'Materials — the fabric library that feeds both the story and the price multiplier.',
+      },
+    ],
+    link: 'https://ahmedpaulo77.github.io/Furniture/',
   },
   {
     slug: 'dhaman',
@@ -880,3 +930,4 @@ export const nextProject = (slug: string) => {
   const i = projects.findIndex((p) => p.slug === slug)
   return projects[(i + 1) % projects.length]
 }
+
