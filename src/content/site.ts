@@ -160,7 +160,7 @@ export const projects: Project[] = [
         caption: 'Public landing page — Arabic RTL marketing site for the platform.',
       },
     ],
-    link: 'https://ahmedpaulo77.github.io/hr-web/',
+    link: 'https://hr-web-7ie.pages.dev',
   },
   {
     slug: 'elkwayra',
