@@ -117,7 +117,7 @@ export const projects: Project[] = [
     summary:
       'A private English-learning platform for one teacher’s students — five progressive levels, focused ten-minute video lessons, and access the teacher unlocks step by step.',
     cover: '/images/sites/lingua-cover.webp',
-    coverAlt: 'Lingua members-only English platform landing page in Arabic with the hero headline and a sample lesson card',
+    coverAlt: 'Lingua members-only English platform landing page with the hero headline and a sample lesson card',
     intro:
       'Lingua is a private English-learning platform built for a single teacher and their students. Rather than a public course marketplace, it runs like a closed classroom: five graded levels from A1 to C1, lessons that stay around ten minutes each, and an account the teacher opens by hand — so every student only ever sees the level they are ready for.',
     challenge:
