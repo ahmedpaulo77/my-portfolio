@@ -30,7 +30,7 @@ export interface Project {
 export const site = {
   name: 'Ahmed Abdelmaqsoud',
   monogram: 'Ahmed Abdelmaqsoud',
-  role: 'Front-end developer — React.js & Firebase',
+  role: 'Full-stack developer (front-end focused) — React.js · Node.js',
   location: 'Egypt — working remotely',
   availability: 'Available for freelance projects',
   email: 'p638599@gmail.com',
@@ -48,8 +48,8 @@ export const site = {
 }
 
 export const hero = {
-  line1: 'Front-end developer',
-  line2: '& React + Firebase specialist',
+  line1: 'Full-stack developer',
+  line2: '(front-end focused) · React · Node.js',
 }
 
 export const studies = {
@@ -113,13 +113,13 @@ export const projects: Project[] = [
     title: 'Lingua',
     category: 'Members-only English learning platform',
     year: '2026',
-    role: 'React.js · RTL Arabic · Auth & progress tracking',
+    role: 'Full-stack · React.js · Node.js REST API · JWT auth · RTL Arabic',
     summary:
       'A private English-learning platform for one teacher’s students — five progressive levels, focused ten-minute video lessons, and access the teacher unlocks step by step.',
     cover: '/images/sites/lingua-cover.webp',
     coverAlt: 'Lingua members-only English platform landing page with the hero headline and a sample lesson card',
     intro:
-      'Lingua is a private English-learning platform built for a single teacher and their students. Rather than a public course marketplace, it runs like a closed classroom: five graded levels from A1 to C1, lessons that stay around ten minutes each, and an account the teacher opens by hand — so every student only ever sees the level they are ready for.',
+      'Lingua is a private English-learning platform built for a single teacher and their students. Rather than a public course marketplace, it runs like a closed classroom: five graded levels from A1 to C1, lessons that stay around ten minutes each, and an account the teacher opens by hand — so every student only ever sees the level they are ready for. I built it end to end — the React front end and the Node.js REST API that serves it.',
     challenge:
       'Most learning platforms hand everyone the same library and hope they keep up. Here the opposite was needed: total control for the teacher, clarity for the student, and enough security that a paid account cannot simply be shared around.',
     approach: [
@@ -135,9 +135,13 @@ export const projects: Project[] = [
         heading: 'Hand-made accounts, one device at a time',
         body: 'There is no public sign-up: the teacher creates each account and sends an ID with a temporary password that is changed on first login. A session is tied to one device and locks itself after a short idle period.',
       },
+      {
+        heading: 'The Node.js API behind it',
+        body: 'The front end is only half of it — I built the REST API it runs on: Node.js with JWT access and refresh tokens, admin endpoints for levels, students and videos, and a heartbeat check that keeps each account on a single device.',
+      },
     ],
     outcome:
-      'A working members-only platform — landing page, login, five graded levels and a teacher-controlled unlock flow — that reads clearly on a phone and keeps accounts honest.',
+      'A working members-only platform — landing page, login, five graded levels, a teacher-controlled unlock flow and the Node.js API behind all of it — that reads clearly on a phone and keeps accounts honest.',
     images: [
       {
         src: '/images/sites/lingua-detail.webp',
@@ -206,13 +210,13 @@ export const projects: Project[] = [
     title: 'HR Portal',
     category: 'HR management SaaS',
     year: '2026',
-    role: 'React.js · Firebase · RTL Arabic · Dashboard UI',
+    role: 'Full-stack · React.js · Node.js REST API · RTL Arabic · Dashboard UI',
     summary:
       'A complete human-resources platform with a public landing page, an admin dashboard and an employee portal — requests, leaves, attendance, documents and multi-level approvals in one place.',
     cover: '/images/sites/hr-portal-cover.webp',
     coverAlt: 'HR Portal sign-in screen with the Arabic welcome headline and role shortcuts',
     intro:
-      'HR Portal is a full human-resources system built for companies that run on requests: time off, attendance, expenses, documents and payroll-adjacent workflows. It ships with three surfaces — a marketing landing page, an admin control panel and a self-service employee portal — all in Arabic with RTL layout and a built-in dark/light theme.',
+      'HR Portal is a full human-resources system built for companies that run on requests: time off, attendance, expenses, documents and payroll-adjacent workflows. It ships with three surfaces — a marketing landing page, an admin control panel and a self-service employee portal — all in Arabic with RTL layout and a built-in dark/light theme. The dashboards sit on a Node.js REST API I built alongside them, with role-based access enforced at the endpoint.',
     challenge:
       'Replace paper forms and group-chat approvals with one system where employees submit, managers review, and admins see the full picture — without training the whole company.',
     approach: [
@@ -228,9 +232,13 @@ export const projects: Project[] = [
         heading: 'RTL-first with dark mode',
         body: 'Every screen is Arabic-first with correct RTL alignment, plus a dark/light toggle so the dashboard is comfortable in any office.',
       },
+      {
+        heading: 'The Node.js API behind the dashboards',
+        body: 'I built the REST API the portal runs on — Node.js endpoints for authentication, attendance, leave balances, documents and dependents, with each role checked on the server before data comes back.',
+      },
     ],
     outcome:
-      'A live HR platform that replaces spreadsheets and chats with tracked requests, clear approvals and real-time visibility for every role.',
+      'A live HR platform — React dashboards on top of a Node.js REST API — that replaces spreadsheets and chats with tracked requests, clear approvals and real-time visibility for every role.',
     images: [
       {
         src: '/images/sites/hr-portal-detail.webp',

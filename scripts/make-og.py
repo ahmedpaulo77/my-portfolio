@@ -106,17 +106,17 @@ draw.text((62, 206), "Ahmed", font=name_font, fill=INK)
 draw.text((62, 206 + name_font.size + 4), "Abdelmaqsoud", font=name_font, fill=INK)
 name_bottom = 206 + (name_font.size + 4) * 2
 
-role = fit("Front-end developer — React.js & Firebase", REG, 22, 440)
-draw.text((64, name_bottom + 26), "Front-end developer", font=role, fill=(201, 204, 209))
+role = fit("Full-stack developer — React.js & Node.js", REG, 22, 440)
+draw.text((64, name_bottom + 26), "Full-stack developer", font=role, fill=(201, 204, 209))
 draw.text(
     (64, name_bottom + 26 + role.size + 6),
-    "React.js + Firebase",
+    "React.js + Node.js",
     font=role,
     fill=(201, 204, 209),
 )
 
 foot = ImageFont.truetype(REG, 15)
-draw.text((64, 520), "17 live projects — SaaS, clinics, commerce, restaurants", font=foot, fill=MUTED)
+draw.text((64, 520), "19 live projects — SaaS, clinics, commerce, restaurants", font=foot, fill=MUTED)
 draw.text((64, 546), "ahmedpaulo77.github.io/my-portfolio", font=foot, fill=(150, 155, 164))
 
 canvas.convert("RGB").save(ROOT / "public" / "og.png", optimize=True)
