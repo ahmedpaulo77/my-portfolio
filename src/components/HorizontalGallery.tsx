@@ -17,7 +17,7 @@ export function HorizontalGallery() {
   const track = useRef<HTMLDivElement>(null)
   const reduced = usePrefersReducedMotion()
 
-  const items = projects.slice(0, 5).map((p) => ({
+  const items = projects.slice(0, 6).map((p) => ({
     src: assetUrl(p.cover), alt: p.coverAlt, caption: `${p.title} — ${p.category}`,
   }))
 

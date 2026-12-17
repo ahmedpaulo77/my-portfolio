@@ -109,6 +109,99 @@ export const contact = {
 
 export const projects: Project[] = [
   {
+    slug: 'lingua',
+    title: 'Lingua',
+    category: 'Members-only English learning platform',
+    year: '2026',
+    role: 'React.js · RTL Arabic · Auth & progress tracking',
+    summary:
+      'A private English-learning platform for one teacher’s students — five progressive levels, focused ten-minute video lessons, and access the teacher unlocks step by step.',
+    cover: '/images/sites/lingua-cover.webp',
+    coverAlt: 'Lingua members-only English platform landing page in Arabic with the hero headline and a sample lesson card',
+    intro:
+      'Lingua is a private English-learning platform built for a single teacher and their students. Rather than a public course marketplace, it runs like a closed classroom: five graded levels from A1 to C1, lessons that stay around ten minutes each, and an account the teacher opens by hand — so every student only ever sees the level they are ready for.',
+    challenge:
+      'Most learning platforms hand everyone the same library and hope they keep up. Here the opposite was needed: total control for the teacher, clarity for the student, and enough security that a paid account cannot simply be shared around.',
+    approach: [
+      {
+        heading: 'Levels that unlock on purpose',
+        body: 'The five levels are sequential and locked by default. The teacher opens the exact level and videos a student is ready for, so progress is guided step by step instead of being left to the catalogue.',
+      },
+      {
+        heading: 'Ten-minute lessons, saved progress',
+        body: 'Each level holds ten to fifteen focused videos around ten minutes long, ordered on purpose and without padding. Watch progress is kept inside every level, so a student always resumes where they stopped.',
+      },
+      {
+        heading: 'Hand-made accounts, one device at a time',
+        body: 'There is no public sign-up: the teacher creates each account and sends an ID with a temporary password that is changed on first login. A session is tied to one device and locks itself after a short idle period.',
+      },
+    ],
+    outcome:
+      'A working members-only platform — landing page, login, five graded levels and a teacher-controlled unlock flow — that reads clearly on a phone and keeps accounts honest.',
+    images: [
+      {
+        src: '/images/sites/lingua-detail.webp',
+        alt: 'Lingua features section listing levels, short video lessons and teacher follow-up',
+        caption: 'Why the platform — levels, short lessons and teacher follow-up on one page.',
+      },
+      {
+        src: '/images/sites/lingua-detail2.webp',
+        alt: 'Lingua learning-experience section with a student at a laptop and the five level cards from Beginner to Advanced',
+        caption: 'The learning experience, then the five levels from Beginner to Advanced.',
+      },
+      {
+        src: '/images/sites/lingua-detail3.webp',
+        alt: 'Lingua FAQ accordion about accounts, devices and levels, above the start call to action',
+        caption: 'FAQ and the start CTA — how accounts are made and levels are opened.',
+      },
+    ],
+    link: 'https://english-course-882.pages.dev/',
+  },
+  {
+    slug: 'aamalypro',
+    title: 'Aamaly Pro',
+    category: 'Business management SaaS',
+    year: '2026',
+    role: 'React.js · Firebase · Dashboard UI',
+    summary:
+      'An Arabic business operating system — point of sale, invoices, inventory, clients and team permissions in one dashboard.',
+    cover: '/images/sites/aamalypro-cover.webp',
+    coverAlt: 'Aamaly Pro landing page in Arabic with the headline “manage your business from one place”',
+    intro:
+      'Small businesses often run on a point-of-sale, a spreadsheet and a WhatsApp group. Aamaly Pro puts those three into a single Arabic dashboard with a real data model behind it.',
+    challenge:
+      'One product that a shop, restaurant, clinic or company can all use — with isolated data per business and permissions an owner can understand without training.',
+    approach: [
+      {
+        heading: 'POS first',
+        body: 'Barcode sales, cashier shifts and thermal receipt printing are the daily entry point, because that is where the business actually lives.',
+      },
+      {
+        heading: 'Documents that leave the screen',
+        body: 'Professional invoices exported to PDF in one click, with stock updated automatically on every sale or purchase.',
+      },
+      {
+        heading: 'Teams and isolation',
+        body: 'Role-based permissions with complete data separation between businesses — all in RTL Arabic, with a demo mode and a 14-day trial.',
+      },
+    ],
+    outcome:
+      'A complete SaaS product: landing page, signup and trial flow, demo mode, and a dashboard built around daily operations.',
+    images: [
+      {
+        src: '/images/sites/aamalypro-detail.webp',
+        alt: 'Aamaly Pro landing page features section',
+        caption: 'POS, invoices, inventory and team permissions — one platform.',
+      },
+      {
+        src: '/images/sites/aamalypro-detail2.webp',
+        alt: 'A lower section of the Aamaly Pro landing page',
+        caption: 'Built for shops, restaurants and clinics alike.',
+      },
+    ],
+    link: 'https://aamalypro.com/',
+  },
+  {
     slug: 'hr-portal',
     title: 'HR Portal',
     category: 'HR management SaaS',
@@ -205,50 +298,6 @@ export const projects: Project[] = [
       },
     ],
     link: 'https://elkwayra.com/',
-  },
-  {
-    slug: 'aamalypro',
-    title: 'Aamaly Pro',
-    category: 'Business management SaaS',
-    year: '2026',
-    role: 'React.js · Firebase · Dashboard UI',
-    summary:
-      'An Arabic business operating system — point of sale, invoices, inventory, clients and team permissions in one dashboard.',
-    cover: '/images/sites/aamalypro-cover.webp',
-    coverAlt: 'Aamaly Pro landing page in Arabic with the headline “manage your business from one place”',
-    intro:
-      'Small businesses often run on a point-of-sale, a spreadsheet and a WhatsApp group. Aamaly Pro puts those three into a single Arabic dashboard with a real data model behind it.',
-    challenge:
-      'One product that a shop, restaurant, clinic or company can all use — with isolated data per business and permissions an owner can understand without training.',
-    approach: [
-      {
-        heading: 'POS first',
-        body: 'Barcode sales, cashier shifts and thermal receipt printing are the daily entry point, because that is where the business actually lives.',
-      },
-      {
-        heading: 'Documents that leave the screen',
-        body: 'Professional invoices exported to PDF in one click, with stock updated automatically on every sale or purchase.',
-      },
-      {
-        heading: 'Teams and isolation',
-        body: 'Role-based permissions with complete data separation between businesses — all in RTL Arabic, with a demo mode and a 14-day trial.',
-      },
-    ],
-    outcome:
-      'A complete SaaS product: landing page, signup and trial flow, demo mode, and a dashboard built around daily operations.',
-    images: [
-      {
-        src: '/images/sites/aamalypro-detail.webp',
-        alt: 'Aamaly Pro landing page features section',
-        caption: 'POS, invoices, inventory and team permissions — one platform.',
-      },
-      {
-        src: '/images/sites/aamalypro-detail2.webp',
-        alt: 'A lower section of the Aamaly Pro landing page',
-        caption: 'Built for shops, restaurants and clinics alike.',
-      },
-    ],
-    link: 'https://aamalypro.com/',
   },
   {
     slug: 'rwcon',
