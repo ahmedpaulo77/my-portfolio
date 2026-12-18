@@ -61,14 +61,14 @@ export const studies = {
 export const about = {
   heading: 'About',
   paragraphs: [
-    'I’m a front-end developer based in Egypt, focused on React.js and Firebase. I build complete systems — not just pages: SaaS platforms, booking systems, and websites for clinics, businesses and online stores.',
-    'Graduate of Future University in Egypt (FUE). I work as a freelancer on Khamsat, Mostaql and LinkedIn, and I’ve shipped 18 projects that are live and clickable.',
+    'I’m a full-stack developer with a front-end focus, based in Egypt — React.js and TypeScript on the front, Node.js REST APIs on the back. I build complete systems, not just pages: SaaS platforms, booking systems, and websites for clinics, businesses and online stores.',
+    'Graduate of Future University in Egypt (FUE). I work as a freelancer on Khamsat, Mostaql and LinkedIn, and I’ve shipped 19 projects that are live and clickable.',
     'Every build starts with the flow: what the visitor needs to do, then the interface. I care about fast load times, clean responsive layouts, RTL Arabic support and handing over code the next developer can read.',
   ],
   experience: [
-    { period: 'Now', item: 'Freelance front-end developer — React.js & Firebase' },
+    { period: 'Now', item: 'Freelance full-stack developer — React.js, Node.js & Firebase' },
     { period: 'Platforms', item: 'Khamsat · Mostaql · LinkedIn' },
-    { period: 'Shipped', item: '18 live projects — SaaS, booking, clinic & store websites' },
+    { period: 'Shipped', item: '19 live projects — SaaS, booking, clinic & store websites' },
   ],
   portrait: '/images/about-dev.jpg',
   portraitAlt: 'MacBook Pro with code editor open showing JavaScript and GSAP animation code',
@@ -85,8 +85,13 @@ export const capabilities = {
       tags: ['React.js', 'JavaScript', 'HTML5', 'CSS3', 'React Router'],
     },
     {
+      title: 'Node.js APIs',
+      body: 'The REST APIs behind two of the platforms — JWT access and refresh tokens, role checks on every endpoint, and admin routes for the data the dashboards read.',
+      tags: ['Node.js', 'REST API', 'JWT auth', 'Role-based access'],
+    },
+    {
       title: 'Firebase & data',
-      body: 'Authentication, Firestore, storage and hosting — the full stack behind the interface, wired up and secured.',
+      body: 'Authentication, Firestore, storage and hosting — a secure data layer behind the interface, wired up and locked down at the rules level.',
       tags: ['Firebase Auth', 'Firestore', 'Storage', 'Hosting'],
     },
     {

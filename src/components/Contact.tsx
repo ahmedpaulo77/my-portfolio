@@ -58,7 +58,7 @@ export function Contact() {
         )}
       </div>
       <div className="foot">
-        <span>© {new Date().getFullYear()} {site.name} — Front-end developer, Egypt.</span>
+        <span>© {new Date().getFullYear()} {site.name} — Full-stack developer (front-end focused), Egypt.</span>
         <span>{site.location} · {site.availability}</span>
       </div>
     </footer>
