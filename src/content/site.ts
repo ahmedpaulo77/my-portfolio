@@ -62,13 +62,13 @@ export const about = {
   heading: 'About',
   paragraphs: [
     'I’m a full-stack developer with a front-end focus, based in Egypt — React.js and TypeScript on the front, Node.js REST APIs on the back. I build complete systems, not just pages: SaaS platforms, booking systems, and websites for clinics, businesses and online stores.',
-    'Graduate of Future University in Egypt (FUE). I work as a freelancer on Khamsat, Mostaql and LinkedIn, and I’ve shipped 19 projects that are live and clickable.',
+    'Graduate of Future University in Egypt (FUE). I work as a freelancer on Khamsat, Mostaql and LinkedIn, and I’ve shipped 20 projects that are live and clickable.',
     'Every build starts with the flow: what the visitor needs to do, then the interface. I care about fast load times, clean responsive layouts, RTL Arabic support and handing over code the next developer can read.',
   ],
   experience: [
     { period: 'Now', item: 'Freelance full-stack developer — React.js, Node.js & Firebase' },
     { period: 'Platforms', item: 'Khamsat · Mostaql · LinkedIn' },
-    { period: 'Shipped', item: '19 live projects — SaaS, booking, clinic & store websites' },
+    { period: 'Shipped', item: '20 live projects — SaaS, booking, clinic & store websites' },
   ],
   portrait: '/images/about-dev.jpg',
   portraitAlt: 'MacBook Pro with code editor open showing JavaScript and GSAP animation code',
@@ -113,6 +113,50 @@ export const contact = {
 }
 
 export const projects: Project[] = [
+  {
+    slug: 'aqarak',
+    title: 'Aqarak',
+    category: 'Property & rental management SaaS',
+    year: '2026',
+    role: 'Full-stack · React.js · TypeScript · Node.js · Prisma · PostgreSQL · JWT',
+    summary:
+      'A full-stack Arabic property management platform — buildings, units, automated rent schedules, WhatsApp reminders, maintenance tracking and owner net-payout statements.',
+    cover: '/images/sites/aqarak-cover.webp',
+    coverAlt: 'Aqarak property management landing page in Arabic showing a sunset residential tower and live portfolio KPI card',
+    intro:
+      'Aqarak is a full-stack property and rental management SaaS built end to end with React, TypeScript, Node.js, Express, Prisma ORM and PostgreSQL. It connects three roles — Office Admin, Property Owner and Tenant — inside one RTL Arabic platform with both light and dark modes, replacing spreadsheets and WhatsApp threads with tracked contracts, rent schedules and net-payout statements.',
+    challenge:
+      'Landlords and brokerage offices lose track of late rent, expiring leases and owner maintenance deductions. The platform had to enforce strict data isolation between owners, automate monthly payment schedules the moment a contract is signed, and let anyone test all three roles in one click.',
+    approach: [
+      {
+        heading: 'Automated contract-to-payment engine',
+        body: 'Creating a lease runs inside a Prisma transaction: the server generates the full monthly installment schedule automatically and flips the unit status to rented so no month is ever missed.',
+      },
+      {
+        heading: 'Three role-scoped portals (RBAC)',
+        body: 'Admin manages the full portfolio, Owners see only their own buildings and net statements, and Tenants view their lease, submit transfer references and open maintenance requests — all enforced by JWT checks on the API.',
+      },
+      {
+        heading: 'Collections, WhatsApp & printable PDFs',
+        body: 'Late payments surface immediately with one-tap WhatsApp reminder links, payment review workflows for InstaPay transfers, printable PDF rent receipts, and owner statements calculated as collected minus commission minus maintenance.',
+      },
+    ],
+    outcome:
+      'A live, deployed full-stack platform (GitHub Pages + Render + Neon PostgreSQL) with 6 editorial public pages, split-screen login with one-click demo access for all 3 roles, and a real relational backend that auto-seeds demo data on startup.',
+    images: [
+      {
+        src: '/images/sites/aqarak-detail.webp',
+        alt: 'Aqarak managed properties showcase with category and city filters and architectural property cards',
+        caption: 'Managed properties catalogue — filterable by city and building type with detail modals.',
+      },
+      {
+        src: '/images/sites/aqarak-detail2.webp',
+        alt: 'Aqarak split-screen login page with one-click demo cards for Admin, Owner and Tenant',
+        caption: 'Split-screen login with one-click demo access for Admin, Owner and Tenant roles.',
+      },
+    ],
+    link: 'https://ahmedpaulo77.github.io/Aqarak/',
+  },
   {
     slug: 'lingua',
     title: 'Lingua',

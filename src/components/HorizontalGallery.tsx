@@ -17,7 +17,11 @@ export function HorizontalGallery() {
   const track = useRef<HTMLDivElement>(null)
   const reduced = usePrefersReducedMotion()
 
-  const items = projects.slice(0, 6).map((p) => ({
+  // Keep Aqarak featured as the 2nd frame inside the 6-frame horizontal showcase strip.
+  const featuredOrder = projects.length >= 6
+    ? [projects[1], projects[0], projects[2], projects[3], projects[4], projects[5]]
+    : projects.slice(0, 6)
+  const items = featuredOrder.map((p) => ({
     src: assetUrl(p.cover), alt: p.coverAlt, caption: `${p.title} — ${p.category}`,
   }))
 
