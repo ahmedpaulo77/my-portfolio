@@ -2,72 +2,135 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Ahmed Abdelmaqsoud — CV</title>
+<title>Ahmed Abdelmaqsoud - Full-Stack Developer CV</title>
 <style>
-  @page { size: A4; margin: 0; }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  body {
-    font-family: 'Segoe UI', 'Inter', Arial, sans-serif;
-    color: #1a1a2e;
-    background: #fff;
-    font-size: 10.5pt;
-    line-height: 1.5;
+  @page {
+    size: A4;
+    margin: 9mm 12mm;
   }
-  .page { width: 210mm; min-height: 297mm; padding: 14mm 16mm 12mm; position: relative; }
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  body {
+    font-family: Arial, Helvetica, "Segoe UI", sans-serif;
+    color: #111827;
+    background: #ffffff;
+    font-size: 8.4pt;
+    line-height: 1.32;
+    -webkit-font-smoothing: antialiased;
+  }
+  a {
+    color: #1d4ed8;
+    text-decoration: none;
+  }
+  .page {
+    width: 100%;
+  }
 
   /* Header */
   header {
-    display: flex; justify-content: space-between; align-items: flex-start;
-    border-bottom: 3px solid #6c5ce7; padding-bottom: 14px; margin-bottom: 16px;
+    border-bottom: 2px solid #1e3a8a;
+    padding-bottom: 6px;
+    margin-bottom: 7px;
   }
-  .name { font-size: 26pt; font-weight: 800; letter-spacing: -0.5px; color: #14142b; }
-  .name span { color: #6c5ce7; }
-  .role { font-size: 12.5pt; color: #6c5ce7; font-weight: 600; margin-top: 2px; }
-  .contact { text-align: right; font-size: 9.5pt; color: #444; line-height: 1.7; }
-  .contact a { color: #444; text-decoration: none; }
-  .contact .label { color: #888; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .5px; }
+  h1 {
+    font-size: 18pt;
+    font-weight: 700;
+    color: #0f172a;
+    letter-spacing: -0.3px;
+    line-height: 1.12;
+  }
+  .subtitle {
+    font-size: 9.6pt;
+    font-weight: 600;
+    color: #1e3a8a;
+    margin-top: 1px;
+  }
+  .contact-line {
+    font-size: 7.9pt;
+    color: #374151;
+    margin-top: 3px;
+    line-height: 1.45;
+  }
+  .sep {
+    color: #9ca3af;
+    margin: 0 4px;
+  }
 
   /* Sections */
+  section {
+    margin-bottom: 7px;
+  }
   h2 {
-    font-size: 11pt; text-transform: uppercase; letter-spacing: 1.5px;
-    color: #14142b; margin: 18px 0 8px;
-    display: flex; align-items: center; gap: 8px;
+    font-size: 8.8pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: #1e3a8a;
+    border-bottom: 1px solid #d1d5db;
+    padding-bottom: 1.5px;
+    margin-bottom: 4px;
   }
-  h2::after { content: ''; flex: 1; height: 1px; background: #e3e0f5; }
-  h2 .dot { color: #6c5ce7; }
-
-  p.summary { text-align: justify; color: #333; }
-
-  /* Projects table */
-  table.projects { width: 100%; border-collapse: collapse; }
-  table.projects td, table.projects th {
-    padding: 6px 8px; vertical-align: top; text-align: left;
-    border-bottom: 1px solid #f0eefb;
+  p.summary {
+    color: #1f2937;
+    font-size: 8.3pt;
+    line-height: 1.35;
   }
-  table.projects tr { page-break-inside: avoid; }
-  table.projects td:first-child { font-weight: 700; color: #14142b; width: 24%; white-space: nowrap; }
-  table.projects td:nth-child(2) { color: #444; width: 46%; }
-  table.projects td:last-child { color: #6c5ce7; font-size: 9pt; font-weight: 600; width: 30%; }
-  .proj-link { font-size: 8.5pt; color: #999; display: block; font-weight: 400; margin-top: 1px; }
 
   /* Skills */
-  .skills { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 18px; }
-  .skill { background: #f7f6ff; border-radius: 6px; padding: 8px 10px; page-break-inside: avoid; }
-  .skill b { color: #14142b; font-size: 9.5pt; display: block; margin-bottom: 2px; }
-  .skill span { color: #555; font-size: 9pt; }
+  .skill-line {
+    font-size: 8.2pt;
+    color: #1f2937;
+    margin-bottom: 1.8px;
+    line-height: 1.32;
+  }
+  .skill-line strong {
+    color: #0f172a;
+  }
 
-  /* Experience & education */
-  .entry { margin-bottom: 10px; page-break-inside: avoid; }
-  .entry .head { display: flex; justify-content: space-between; align-items: baseline; }
-  .entry .title { font-weight: 700; color: #14142b; font-size: 10.5pt; }
-  .entry .period { color: #6c5ce7; font-size: 9pt; font-weight: 600; white-space: nowrap; }
-  .entry ul { margin: 3px 0 0 16px; color: #444; font-size: 9.8pt; }
-  .entry li { margin-bottom: 2px; }
-
-  footer {
-    position: absolute; bottom: 8mm; left: 16mm; right: 16mm;
-    display: flex; justify-content: space-between;
-    font-size: 8.5pt; color: #aaa; border-top: 1px solid #eee; padding-top: 6px;
+  /* Entries */
+  .entry {
+    margin-bottom: 5px;
+    page-break-inside: avoid;
+  }
+  .entry-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+  }
+  .entry-title {
+    font-weight: 700;
+    font-size: 8.7pt;
+    color: #0f172a;
+  }
+  .entry-meta {
+    font-size: 7.8pt;
+    color: #4b5563;
+    white-space: nowrap;
+  }
+  .entry-sub {
+    font-size: 7.8pt;
+    color: #374151;
+    margin-top: 0.5px;
+  }
+  ul {
+    margin: 2px 0 0 14px;
+    padding: 0;
+  }
+  li {
+    font-size: 8.1pt;
+    color: #1f2937;
+    margin-bottom: 1.2px;
+    line-height: 1.32;
+  }
+  .more-projects {
+    font-size: 7.9pt;
+    color: #4b5563;
+    margin-top: 3px;
+    font-style: italic;
   }
 </style>
 </head>
@@ -75,81 +138,151 @@
 <div class="page">
 
   <header>
-    <div>
-      <div class="name">Ahmed <span>Abdelmaqsoud</span></div>
-      <div class="role">Full-Stack Developer (Front-End Focused) — React.js · Node.js</div>
-    </div>
-    <div class="contact">
-      <div>Cairo, Egypt — Remote</div>
-      <div><a href="mailto:p638599@gmail.com">p638599@gmail.com</a></div>
-      <div>+20 122 081 1060</div>
-      <div><a href="https://github.com/ahmedpaulo77">github.com/ahmedpaulo77</a></div>
-      <div><a href="https://ahmedpaulo77.github.io/my-portfolio">ahmedpaulo77.github.io/my-portfolio</a></div>
+    <h1>Ahmed Abdelmaqsoud</h1>
+    <div class="subtitle">Full-Stack Developer (Front-End Focused) | React.js, TypeScript, Node.js, PostgreSQL</div>
+    <div class="contact-line">
+      Cairo, Egypt (Remote)<span class="sep">|</span>
+      <a href="mailto:p638599@gmail.com">p638599@gmail.com</a><span class="sep">|</span>
+      +20 122 081 1060<br>
+      <a href="https://ahmedpaulo77.github.io/my-portfolio/">ahmedpaulo77.github.io/my-portfolio</a><span class="sep">|</span>
+      <a href="https://github.com/ahmedpaulo77">github.com/ahmedpaulo77</a><span class="sep">|</span>
+      <a href="https://www.linkedin.com/in/ahmed-abd-elmaqsoud-36715641a/">linkedin.com/in/ahmed-abd-elmaqsoud-36715641a</a>
     </div>
   </header>
 
-  <h2><span class="dot">◆</span> Summary</h2>
-  <p class="summary">
-    Full-stack developer with a front-end focus who has shipped <b>20 live products</b> — SaaS platforms,
-    booking systems, POS dashboards and RTL Arabic storefronts — using <b>React.js, TypeScript, Node.js,
-    PostgreSQL, Prisma, Firebase, GSAP</b> and custom WebGL. I build complete systems end-to-end: on three platforms I built the
-    Node.js REST APIs (JWT auth, role-based access) behind the React front end as well. Available for
-    freelance projects.
-  </p>
+  <section>
+    <h2>Summary</h2>
+    <p class="summary">
+      Full-Stack Developer (Front-End Focused) with 3+ years of freelance experience building and shipping 21 live web applications, e-commerce platforms, SaaS platforms, ERP-style business management systems, booking systems, and bilingual RTL/LTR interfaces. Strong command of React.js, TypeScript, and modern front-end architecture alongside Node.js, Express.js, PostgreSQL, Prisma ORM, JWT authentication, RBAC, and Firebase. Open to remote full-time, contract, and freelance opportunities.
+    </p>
+  </section>
 
-  <h2><span class="dot">◆</span> Selected Projects — all live</h2>
-  <table class="projects">
-    <tr><td>Aqarak</td><td>Property &amp; rental management SaaS — Admin/Owner/Tenant portals, auto-generated rent schedules, WhatsApp reminders &amp; owner PDF statements</td><td>Full-stack · Node · Postgres<div class="proj-link">ahmedpaulo77.github.io/Aqarak</div></td></tr>
-    <tr><td>Lingua</td><td>Members-only English-learning platform — 5 graded levels (A1–C1), 10-minute video lessons, teacher-controlled unlocks &amp; single-device sessions</td><td>Full-stack · React · Node API<div class="proj-link">english-course-882.pages.dev</div></td></tr>
-    <tr><td>HR Portal</td><td>HR SaaS — admin/manager/employee dashboards, leaves, attendance, multi-level approvals · Arabic RTL + dark mode</td><td>Full-stack · React · Node API<div class="proj-link">hr-web-7ie.pages.dev</div></td></tr>
-    <tr><td>Aamaly Pro</td><td>Business OS — POS, PDF invoices, inventory, team permissions</td><td>React · Firebase<div class="proj-link">aamalypro.com</div></td></tr>
-    <tr><td>BookFlow</td><td>Arabic booking SaaS — conflict-free slots, multi-branch, email notifications</td><td>React · Firebase<div class="proj-link">bookflow-amber.vercel.app</div></td></tr>
-    <tr><td>Dar Furniture</td><td>Made-to-measure storefront with live pricing engine + WhatsApp ordering</td><td>React 18 · TS · Vite<div class="proj-link">ahmedpaulo77.github.io/Furniture</div></td></tr>
-    <tr><td>Elkwayra</td><td>Arabic football quiz platform — 7 game modes, host-first UI</td><td>React · RTL<div class="proj-link">elkwayra.com</div></td></tr>
-    <tr><td>RWCON</td><td>Contracting &amp; landscaping company site (Saudi) — projects + WhatsApp funnel</td><td>React · RTL<div class="proj-link">rwcon-sa.com</div></td></tr>
-    <tr><td>Dr. Mohamed Omar</td><td>Ophthalmology clinic — credentials, LASIK/cataract services, booking CTAs</td><td>React · RTL<div class="proj-link">ahmedpaulo77.github.io/dr-mohamed</div></td></tr>
-    <tr><td>Dr. Allam Clinic</td><td>Nutrition clinic — programmes, BMI calculator, consultation flow</td><td>React · RTL<div class="proj-link">ahmedpaulo77.github.io/dr-allam-clinic</div></td></tr>
-    <tr><td>Hayah Clinic</td><td>Weight-loss &amp; physio clinic — 3 branches, Zoom consultations</td><td>React · RTL<div class="proj-link">ahmedpaulo77.github.io/ahmed-abdelkader</div></td></tr>
-    <tr><td>Shiny Dental</td><td>Bilingual (AR/EN) dental clinic — 15 procedures, booking</td><td>React · RTL<div class="proj-link">ahmedpaulo77.github.io/shiny-dental</div></td></tr>
-    <tr><td>Global Auto Parts</td><td>B2B catalogue — OEM search, filters, quote requests, shipment tracking</td><td>React<div class="proj-link">ahmedpaulo77.github.io/cars</div></td></tr>
-    <tr><td>Stores &amp; restaurants</td><td>Élite, Élégance, FORME (fashion) · SAVOR, Bloom Kitchen (restaurants) · Dhaman (maintenance) · Al-Nokhba (law firm)</td><td>React · RTL<div class="proj-link">Live on GitHub Pages</div></td></tr>
-  </table>
+  <section>
+    <h2>Technical Skills</h2>
+    <div class="skill-line"><strong>Front-End:</strong> React.js, TypeScript, JavaScript (ES6+), HTML5, CSS3, React Router, Vite, Recharts, Responsive Design, RTL / Bilingual (AR/EN), Accessibility (ARIA)</div>
+    <div class="skill-line"><strong>Back-End &amp; APIs:</strong> Node.js, Express.js, RESTful APIs, JWT Authentication (Access &amp; Refresh Tokens), Role-Based Access Control (RBAC), Zod Validation</div>
+    <div class="skill-line"><strong>Databases &amp; Cloud:</strong> PostgreSQL, Prisma ORM, SQL, SQLite, Firebase (Auth, Firestore, Storage, Hosting)</div>
+    <div class="skill-line"><strong>Business Systems &amp; ERP:</strong> POS, Invoicing &amp; PDF Documents, Inventory Management, Multi-tenant &amp; Multi-branch, Role-Based Access Control (RBAC), Approval Workflows, Reporting, Process Automation</div>
+    <div class="skill-line"><strong>E-Commerce:</strong> Product Catalog &amp; Variants, Cart &amp; Checkout, Coupons &amp; Shipping Zones, Transactional Inventory &amp; Stock Control, Contact-Verified Order Tracking, Bilingual RTL Storefronts (HeliData Tech)</div>
+    <div class="skill-line"><strong>Deployment &amp; Tooling:</strong> Git, GitHub, GitHub Actions (CI/CD), Render, Cloudflare Pages, Vercel, GitHub Pages, Neon</div>
+    <div class="skill-line"><strong>Motion &amp; Graphics:</strong> GSAP, ScrollTrigger, WebGL, Custom GLSL Shaders</div>
+  </section>
 
-  <h2><span class="dot">◆</span> Skills</h2>
-  <div class="skills">
-    <div class="skill"><b>Front-End</b><span>React.js · JavaScript ES6+ · TypeScript · HTML5 · CSS3 · React Router · Vite</span></div>
-    <div class="skill"><b>Backend &amp; Infra</b><span>Node.js REST APIs · JWT (access + refresh) · Firebase (Auth, Firestore, Storage, Hosting) · Git &amp; GitHub</span></div>
-    <div class="skill"><b>Motion &amp; WebGL</b><span>GSAP · ScrollTrigger · Custom GLSL shaders · WebGL post-processing</span></div>
-    <div class="skill"><b>Practices</b><span>Responsive &amp; RTL/Arabic-first design · Accessibility (ARIA) · Clean component architecture · Fast load times</span></div>
-  </div>
-
-  <h2><span class="dot">◆</span> Experience</h2>
-  <div class="entry">
-    <div class="head">
-      <span class="title">Freelance Full-Stack Developer (Front-End Focused)</span>
-      <span class="period">Present</span>
+  <section>
+    <h2>Experience</h2>
+    <div class="entry">
+      <div class="entry-head">
+        <span class="entry-title">Freelance Full-Stack Developer (Front-End Focused)</span>
+        <span class="entry-meta">2023 - Present | Remote</span>
+      </div>
+      <div class="entry-sub">Independent - Khamsat, Mostaql &amp; LinkedIn</div>
+      <ul>
+        <li>Delivered 21 live production projects for clients across Egypt and the Gulf, spanning e-commerce, SaaS platforms, healthcare clinics, B2B catalogues, contracting, and hospitality.</li>
+        <li>Architected and shipped 4 end-to-end SaaS products from scratch, covering landing pages, authentication flows, multi-role dashboards, relational/NoSQL data models, and live deployment.</li>
+        <li>Built Node.js / Express.js REST APIs backing 3 platforms, implementing JWT access/refresh token rotation, server-side RBAC, Zod input validation, and Prisma database transactions.</li>
+        <li>Engineered bilingual (Arabic/English) RTL-first interfaces with dark/light theming, clean component architecture, and fast static builds on Vite, Cloudflare Pages, and GitHub Pages.</li>
+      </ul>
     </div>
-    <div style="color:#6c5ce7; font-size:9.5pt; font-weight:600;">Khamsat · Mostaql · LinkedIn</div>
-    <ul>
-      <li>Shipped 20 live projects across SaaS, e-commerce, healthcare, hospitality and local business.</li>
-      <li>Built 4 complete SaaS products from scratch — landing page, signup/trial flow, dashboards and data models.</li>
-      <li>Owned the full stack on three platforms — built the Node.js REST APIs (JWT auth, roles, PostgreSQL &amp; approvals) behind the React front ends.</li>
-      <li>Delivered Arabic-first RTL interfaces with dark mode and bilingual support for MENA clients.</li>
-    </ul>
-  </div>
+  </section>
 
-  <h2><span class="dot">◆</span> Education</h2>
-  <div class="entry">
-    <div class="head">
-      <span class="title">Future University in Egypt (FUE)</span>
-      <span class="period">Graduate</span>
+  <section>
+    <h2>Selected Projects</h2>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span class="entry-title">HeliData Tech - Bilingual E-Commerce &amp; Merchant Operations Platform</span>
+        <span class="entry-meta"><a href="https://helidata-tech.onrender.com/">helidata-tech.onrender.com</a></span>
+      </div>
+      <div class="entry-sub">React 18, TypeScript, Vite, Recharts, Node.js, Express.js, Prisma ORM, PostgreSQL (Neon), JWT, Zod</div>
+      <ul>
+        <li>Built a full-stack bilingual (AR/EN, RTL/LTR) storefront and merchant dashboard with a variant catalog, cart, transactional checkout (atomic stock decrements and coupon usage), city-based shipping zones, contact-verified order tracking, coupon management, and live profit analytics.</li>
+        <li>Engineered rotating httpOnly refresh tokens with reuse detection, RBAC, Zod validation, rate limiting on auth/checkout/tracking, and 25 automated API tests (Vitest + Supertest) in GitHub Actions CI, deployed via a Render Blueprint with PostgreSQL on Neon.</li>
+      </ul>
     </div>
-  </div>
 
-  <footer>
-    <span>Ahmed Abdelmaqsoud — Full-Stack Developer (Front-End Focused)</span>
-    <span>p638599@gmail.com · +20 122 081 1060</span>
-  </footer>
+    <div class="entry">
+      <div class="entry-head">
+        <span class="entry-title">Aqarak - Property &amp; Rental Management SaaS</span>
+        <span class="entry-meta"><a href="https://ahmedpaulo77.github.io/Aqarak/">ahmedpaulo77.github.io/Aqarak</a></span>
+      </div>
+      <div class="entry-sub">React 18, TypeScript, Vite, Recharts, Node.js, Express.js, Prisma ORM, PostgreSQL, JWT, Zod</div>
+      <ul>
+        <li>Built a full-stack bilingual (AR/EN, RTL/LTR) platform with 3 isolated portals (Admin, Property Owner, Tenant), 6 editorial public pages, and one-click demo logins.</li>
+        <li>Automated lease-to-installment generation inside Prisma transactions, server-side RBAC isolation, IDOR protection on maintenance tickets, demo-mode delete guards, automatic JWT token refresh, WhatsApp reminders, and printable PDF receipts and owner statements.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span class="entry-title">Lingua - Members-Only English Learning Platform</span>
+        <span class="entry-meta"><a href="https://english-course-882.pages.dev/">english-course-882.pages.dev</a></span>
+      </div>
+      <div class="entry-sub">React.js, Node.js, REST API, JWT Auth, RTL Arabic</div>
+      <ul>
+        <li>Developed a private classroom platform with 5 sequential levels (A1-C1), teacher-controlled content unlocks, progress persistence, and single-device session enforcement via a heartbeat API endpoint.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span class="entry-title">HR Portal - Human Resources Management SaaS</span>
+        <span class="entry-meta"><a href="https://hr-web-7ie.pages.dev/">hr-web-7ie.pages.dev</a></span>
+      </div>
+      <div class="entry-sub">React.js, Node.js, REST API, RBAC, RTL Arabic, Dark Mode</div>
+      <ul>
+        <li>Built Admin, Manager, and Employee dashboards for leave balances, attendance, documents, and multi-level request approvals backed by a role-protected Node.js REST API.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span class="entry-title">Aamaly Pro - ERP-Style Business Management &amp; POS SaaS</span>
+        <span class="entry-meta"><a href="https://aamalypro.com/">aamalypro.com</a></span>
+      </div>
+      <div class="entry-sub">React.js, Firebase (Auth, Firestore, Hosting)</div>
+      <ul>
+        <li>Delivered a multi-tenant Arabic business management (ERP-style) system covering the core modules: barcode POS, thermal receipts, PDF invoicing, sales &amp; purchase workflows, automatic inventory updates, client management, role-based permissions, demo mode, and a 14-day trial flow.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span class="entry-title">BookFlow - Multi-Branch Booking SaaS</span>
+        <span class="entry-meta"><a href="https://bookflow-amber.vercel.app/">bookflow-amber.vercel.app</a></span>
+      </div>
+      <div class="entry-sub">React.js, Firebase, Vercel</div>
+      <ul>
+        <li>Created a conflict-free appointment booking platform supporting multiple branches, custom working hours, service durations, email notifications, and an admin management dashboard.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span class="entry-title">Dar Furniture - Made-to-Measure Storefront &amp; Configurator</span>
+        <span class="entry-meta"><a href="https://ahmedpaulo77.github.io/Furniture/">ahmedpaulo77.github.io/Furniture</a></span>
+      </div>
+      <div class="entry-sub">React 18, TypeScript, Vite, Parametric SVG, RTL Arabic</div>
+      <ul>
+        <li>Built a real-time pricing engine and dynamic SVG dimension schematic that recalculates cost, deposit, and instalments from selected width, fabric, and finishes, exporting orders straight to WhatsApp.</li>
+      </ul>
+    </div>
+
+    <p class="more-projects">
+      Additional live projects (14+): Elkwayra (football quiz platform), RWCON (Saudi contracting), Global Auto Parts (B2B OEM catalogue), 4 healthcare clinics, 3 fashion stores, 2 restaurants, law firm, and maintenance site - view all at <a href="https://ahmedpaulo77.github.io/my-portfolio/">ahmedpaulo77.github.io/my-portfolio</a>.
+    </p>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="entry" style="margin-bottom: 0;">
+      <div class="entry-head">
+        <span class="entry-title">Bachelor of Science in Computer Science</span>
+        <span class="entry-meta">Graduate</span>
+      </div>
+      <div class="entry-sub">Future University in Egypt (FUE) - Cairo, Egypt</div>
+    </div>
+  </section>
+
 </div>
 </body>
 </html>

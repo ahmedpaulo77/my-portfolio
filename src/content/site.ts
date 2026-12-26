@@ -85,6 +85,11 @@ export const capabilities = {
       tags: ['React.js', 'JavaScript', 'HTML5', 'CSS3', 'React Router'],
     },
     {
+      title: 'E-commerce platforms',
+      body: 'Bilingual storefronts with a real back office — variant catalogs, transactional checkout with atomic stock and coupon updates, shipping zones, contact-verified order tracking and live profit analytics. Built end to end for HeliData Tech.',
+      tags: ['E-commerce', 'Checkout', 'Prisma transactions', 'Order tracking'],
+    },
+    {
       title: 'Node.js APIs',
       body: 'The REST APIs behind two of the platforms — JWT access and refresh tokens, role checks on every endpoint, and admin routes for the data the dashboards read.',
       tags: ['Node.js', 'REST API', 'JWT auth', 'Role-based access'],
