@@ -62,13 +62,13 @@ export const about = {
   heading: 'About',
   paragraphs: [
     'I’m a full-stack developer with a front-end focus, based in Egypt — React.js and TypeScript on the front, Node.js REST APIs on the back. I build complete systems, not just pages: SaaS platforms, booking systems, and websites for clinics, businesses and online stores.',
-    'Graduate of Future University in Egypt (FUE). I work as a freelancer on Khamsat, Mostaql and LinkedIn, and I’ve shipped 20 projects that are live and clickable.',
+    'Graduate of Future University in Egypt (FUE). I work as a freelancer on Khamsat, Mostaql and LinkedIn, and I’ve shipped 21 projects that are live and clickable.',
     'Every build starts with the flow: what the visitor needs to do, then the interface. I care about fast load times, clean responsive layouts, RTL Arabic support and handing over code the next developer can read.',
   ],
   experience: [
     { period: 'Now', item: 'Freelance full-stack developer — React.js, Node.js & Firebase' },
     { period: 'Platforms', item: 'Khamsat · Mostaql · LinkedIn' },
-    { period: 'Shipped', item: '20 live projects — SaaS, booking, clinic & store websites' },
+    { period: 'Shipped', item: '21 live projects — SaaS, booking, clinic & store websites' },
   ],
   portrait: '/images/about-dev.jpg',
   portraitAlt: 'MacBook Pro with code editor open showing JavaScript and GSAP animation code',
@@ -113,6 +113,64 @@ export const contact = {
 }
 
 export const projects: Project[] = [
+  {
+    slug: 'helidata-tech',
+    title: 'HeliData Tech',
+    category: 'Bilingual e-commerce platform',
+    year: '2026',
+    role: 'Full-stack · React.js · TypeScript · Node.js · Express · Prisma · PostgreSQL · JWT',
+    summary:
+      'A complete bilingual (AR/EN) online store with a merchant operations dashboard — catalog, variants, cart, checkout, coupons, shipping, order tracking, analytics and role-based access on a real PostgreSQL back end.',
+    cover: '/images/sites/helidata-tech-cover.webp',
+    coverAlt: 'HeliData Tech storefront hero with bilingual navigation, yellow AeroPulse ANC headphones and a live price card',
+    intro:
+      'HeliData Tech is a full-stack e-commerce platform built end to end — a bilingual English/Arabic storefront and a merchant operations dashboard running on one Express + Prisma API with PostgreSQL. Shoppers browse 16 products and 47 variants, configure colour and capacity with live price and stock, check out with server-validated coupons and city-based shipping, then track their order with the email or phone used at checkout. Merchants manage products, orders, coupons, shipping zones and analytics from a role-protected dashboard — all in LTR English or mirrored RTL Arabic, light or dark.',
+    challenge:
+      'Demo storefronts usually stop at a product grid — stock never moves, coupons are not enforced and the admin panel is a mock. The goal was a production-shaped system where inventory and coupon limits stay correct under concurrent checkouts, customer data stays protected, and a visitor can explore every role in one click without compromising a real store.',
+    approach: [
+      {
+        heading: 'Catalogue, variants and a transactional checkout',
+        body: 'Every product carries variants with their own SKU, colour, capacity, price, compare-at price and live stock. Checkout creates the order inside a Prisma transaction that re-checks availability, atomically decrements stock and claims coupon usage with conditional updates, records status history and logs activity — so two shoppers cannot claim the same last unit or the last coupon use.',
+      },
+      {
+        heading: 'Auth and data boundaries that hold',
+        body: 'JWT access tokens pair with rotating httpOnly refresh tokens and reuse detection that revokes every session on a stolen token. RBAC separates customers from admins, Zod validates every payload, and rate limiters guard auth, checkout, tracking and coupon endpoints. Order tracking requires the matching email or phone, and wrong-contact and unknown-order lookups return the same generic 404.',
+      },
+      {
+        heading: 'One dashboard, English or Arabic',
+        body: 'The merchant dashboard covers live profit and category analytics, product and variant CRUD, an orders pipeline with status history, coupons with usage limits, shipping zones and CSV export. The whole interface is bilingual with mirrored RTL Arabic, light and dark themes, and a DEMO_MODE switch that keeps the one-click demo admin open while destructive deletes stay locked.',
+      },
+      {
+        heading: 'Tested, shipped and observable',
+        body: 'The API is covered by 25 automated tests (Vitest + Supertest) on a throwaway database and validated in GitHub Actions CI. Production runs on Render from a Blueprint with a health check and automatic Prisma schema sync plus seed on every deploy, with PostgreSQL hosted on Neon.',
+      },
+    ],
+    outcome:
+      'A live, deployed full-stack store with storefront, accounts, checkout, contact-verified tracking and a merchant dashboard backed by PostgreSQL on Neon — 25 passing API tests, green CI and automatic deploys.',
+    images: [
+      {
+        src: '/images/sites/helidata-tech-detail.webp',
+        alt: 'HeliData Tech catalog page with category filters, price range, live search and product cards',
+        caption: 'Catalog — URL-driven filters, live search, sort modes and stock-aware variant cards.',
+      },
+      {
+        src: '/images/sites/helidata-tech-detail2.webp',
+        alt: 'HeliData Tech merchant dashboard with profit statistics, revenue by collection donut chart and KPI cards',
+        caption: 'Merchant dashboard — profit, category mix, monthly comparison and live ops metrics.',
+      },
+      {
+        src: '/images/sites/helidata-tech-detail3.webp',
+        alt: 'HeliData Tech admin dashboard in Arabic with right-to-left layout',
+        caption: 'Full RTL Arabic — the same dashboard mirrored and translated end to end.',
+      },
+      {
+        src: '/images/sites/helidata-tech-detail4.webp',
+        alt: 'HeliData Tech orders table with status tabs, payment methods and order status badges',
+        caption: 'Orders — status pipeline and filtering, reflected instantly in customer tracking.',
+      },
+    ],
+    link: 'https://helidata-tech.onrender.com',
+  },
   {
     slug: 'aqarak',
     title: 'Aqarak',
